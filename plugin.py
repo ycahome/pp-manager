@@ -36,6 +36,7 @@
                 <option label="Crow Runner Alarm" value="AAPIPModule"/>
                 <option label="DDS238 ZN/S energy meter, single phase, Modbus RTU" value="domoticz-dds238"/>
                 <option label="DTS238 ZN/S energy meter, three phase, Modbus RTU" value="domoticz-dts238"/>
+                <option label="Daikin Onecta (cloud) air conditioners and heat pumps" value="DaikinOnecta"/>
                 <option label="deCONZ bridge (For Conbee,Raspbee)" value="deCONZ"/>
                 <option label="Dell PowerEdge server via iDRAC Redfish" value="dell-idrac"/>
                 <option label="Denon/Marantz Amplifier" value="Denon4306"/>
@@ -170,6 +171,7 @@ class BasePlugin:
 	    "AAPIPModule":                  ["febalci",         "DomoticzCrowAlarm",                    "Crow Runner Alarm",                 "master"],
             "ChromecastPlugin":             ["Tsjippy",         "ChromecastPlugin",                    	"Chromecast plugin for Domoticz",    "master"],
             "CreasolDomBus":                ["CreasolTech",     "CreasolDomBus",                    	"Creasol DomBus RS485 I/O/Sens modules", "master"],
+            "DaikinOnecta":                 ["Cyberjamming",    "Domoticz-DaikinOnecta",                "Daikin Onecta (cloud) air conditioners and heat pumps", "main"],
             "deCONZ":                       ["Smanar",          "Domoticz-deCONZ",                      "deCONZ bridge (For Conbee,Raspbee)","master"],
             "dell-idrac":                   ["Rouzax",          "dell-idrac-domoticz-plugin",           "Dell PowerEdge server via iDRAC Redfish: temperatures, fans, power, storage and health, plus opt-in power control", "dist"],
             "Denon4306":                    ["dnpwwo",    	"Domoticz-Denon-Plugin",                "Denon/Marantz Amplifier",           "master"],
@@ -199,7 +201,7 @@ class BasePlugin:
             "IKEA-Tradfri":                 ["moroen",          "IKEA-Tradfri-plugin",                  "IKEA Tradfri",                      "master"],
             "Linky":                        ["guillaumezin",    "DomoticzLinky",                        "Linky",                             "master"],
 	    "Link-Tap":                     ["DebugBill",       "Link-Tap",                             "Link-Tap Watering System",          "master"],
-            "luxtronikex":                  ["Rouzax",          "luxtronik-domoticz-plugin-v2",         "Luxtronik-based heat pump controllers (Alpha Innotec)", "dist"],
+            "luxtronikex":                  ["Rouzax",          "luxtronik-domoticz-plugin",            "Luxtronik-based heat pump controllers (Alpha Innotec)", "dist"],
 	    "MeteoAlarmEU":                 ["ycahome",         "MeteoAlarmEU",                         "Meteo Alarm EU RSS Reader",         "master"],
             "mikrotik-routeros":            ["mrin",            "domoticz-routeros-plugin",             "Mikrotik RouterOS",                 "master"],
             "MoonPhases":                   ["ycahome",         "MoonPhases",                           "Moon Phases",                       "master"],
